@@ -7,7 +7,7 @@ if (grade < 10) {
 
     console.log("failed")
 }
-else if (10 < grade && grade <= 12) {
+else if (10 <= grade && grade <= 12) {
 
     console.log("fair grade ")
 }

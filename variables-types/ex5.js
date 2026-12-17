@@ -4,6 +4,6 @@ if (temperature_celsius < 0) {
     console.log("Solid");
 } else if (temperature_celsius >= 0 && temperature_celsius < 100) {
     console.log("Liquid");
-} else {temperature_celsius >= 100
+} else {
     console.log("Gas");
 }

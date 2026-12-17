@@ -1,10 +1,19 @@
 var prompt = require('prompt-sync')();
 
-let n = Number(prompt("enter n number to get the factorial "));
+let n = Number(prompt("enter how many fibonacci terms you want: "));
 
+function fibonacci(n) {
 
-function fibonacci(n){
+    let a = 0;
+    let b = 1;
 
+    for (let i = 0; i < n; i++) {
+        console.log(a);
 
-    let result = 0
+        let next = a + b;
+        a = b;
+        b = next;
+    }
 }
+
+fibonacci(n);

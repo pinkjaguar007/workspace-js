@@ -1,8 +1,15 @@
 var prompt = require('prompt-sync')();
 
+let words = prompt("enter a bunch of words: ");
 
-let words  = prompt(" a bunch of words ")
+let space = 0;
 
-let space = 0
+for (let i = 0; i < words.length; i++) {
 
-for (let i = 0 )
+    if (words[i] === " ") {
+        space++;
+    }
+
+}
+
+console.log(`Number of spaces: ${space}`);

@@ -1,4 +1,8 @@
 {
+  "name": "workspace-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JavaScript fundamentals practice exercises",
   "dependencies": {
     "prompt-sync": "^4.2.0"
   }

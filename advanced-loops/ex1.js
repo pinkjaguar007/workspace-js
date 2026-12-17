@@ -1,19 +1,10 @@
 var prompt = require('prompt-sync')();
 
-let N =  parseInt(prompt("enter a number "));
+let N = parseInt(prompt("enter a number "));
 
+for (let i = 10; i >= 1; i--) {
 
-for (let i = 10 ; i >= 1; i--) 
+    let result = i * N;
 
-    { 
-        
-        result = i*N
-
-        console.log(result )
-
-    
-
-    }
-
-
-
+    console.log(result);
+}
